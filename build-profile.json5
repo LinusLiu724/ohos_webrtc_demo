@@ -1,0 +1,54 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/liuz/.ohos/config/default_har_hap_3sX5TTY0_EaB8UPWHG8fuhEwnNCD0x7ewIJzz0q3u3Y=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A1B4F9DC00D153F2E7C81AFA878DA971EDBD06782C44E4F393AFB2BEA20F0FDE4766765DD11C1",
+          "profile": "/Users/liuz/.ohos/config/default_har_hap_3sX5TTY0_EaB8UPWHG8fuhEwnNCD0x7ewIJzz0q3u3Y=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/liuz/.ohos/config/default_har_hap_3sX5TTY0_EaB8UPWHG8fuhEwnNCD0x7ewIJzz0q3u3Y=.p12",
+          "storePassword": "0000001A49FF236C9D26EF8294A1EBA51E2FA4454D0C01AB9A02BC4A9E1443EF16F871FA9E5ED0766D2C"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony"
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ohos_webrtc",
+      "srcPath": "./ohos_webrtc"
+    }
+  ]
+}
